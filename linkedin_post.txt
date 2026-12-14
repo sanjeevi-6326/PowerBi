@@ -1,0 +1,9 @@
+Built my Power BI sales dashboard 📊
+
+I cleaned the data in Power Query, linked a Date table, wrote a DAX measure and added interactive slicers, using sample sales data.
+
+Next, I want to add profit margin analysis.
+
+GitHub: [your repo link]
+
+#PowerBI #DataAnalytics #DAX #LearningInPublic
